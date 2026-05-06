@@ -138,7 +138,7 @@ HMR Institute of Technology and Management, New Delhi
 | Mahira Khan | [@Walker71619](https://github.com/Walker71619) |
 | Anshul Saxena | [@AnshulAlgoS](https://github.com/AnshulAlgoS) |
 | Avanya Sharm | [@Avanya06](https://github.com/avanya06) |
-| Anshul Saxena | [@Gourika55]((https://github.com/Gourika55)) |
+| Gourika | [@Gourika55](https://github.com/Gourika55) |
 
 ---
 
